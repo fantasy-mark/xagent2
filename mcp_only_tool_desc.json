@@ -1,0 +1,247 @@
+{
+  "generated_at": "2026-06-13T09:04:45Z",
+  "source": "mcp_tools.json (tool descriptions only)",
+  "total_tools": 54,
+  "servers": [
+    {
+      "name": "sdt",
+      "tool_count": 18,
+      "tools": [
+        {
+          "name": "generate_echarts",
+          "description": "Generate visual charts using Apache ECharts with echarts option and configuration dynamically. Apache ECharts is an Open Source JavaScript Visualization Library, which is used to create interactive charts and visualizations in web applications. It supports a wide range of chart types, including line charts, bar charts, pie charts, scatter plots, and more. ECharts is highly customizable and can be integrated with various data sources to create dynamic visualizations."
+        },
+        {
+          "name": "generate_area_chart",
+          "description": "Generate an area chart to show data trends under continuous independent variables and observe the overall data trend, such as, displacement = velocity (average or instantaneous) × time: s = v × t. If the x-axis is time (t) and the y-axis is velocity (v) at each moment, an area chart allows you to observe the trend of velocity over time and infer the distance traveled by the area's size."
+        },
+        {
+          "name": "generate_line_chart",
+          "description": "Generate a line chart to show trends over time, such as, the ratio of Apple computer sales to Apple's profits changed from 2000 to 2016."
+        },
+        {
+          "name": "generate_bar_chart",
+          "description": "Generate a bar chart to show data for numerical comparisons among different categories, such as, comparing categorical data and for horizontal comparisons."
+        },
+        {
+          "name": "generate_pie_chart",
+          "description": "Generate a pie chart to show the proportion of parts, such as, market share and budget allocation."
+        },
+        {
+          "name": "generate_radar_chart",
+          "description": "Generate a radar chart to display multidimensional data (four dimensions or more), such as, evaluate Huawei and Apple phones in terms of five dimensions: ease of use, functionality, camera, benchmark scores, and battery life."
+        },
+        {
+          "name": "generate_scatter_chart",
+          "description": "Generate a scatter chart with optional error bars. Supports per-point error configuration or global unified error limits (upper/lower shadow lines)."
+        },
+        {
+          "name": "generate_sankey_chart",
+          "description": "Generate a sankey chart to visualize the flow of data between different stages or categories, such as, the user journey from landing on a page to completing a purchase."
+        },
+        {
+          "name": "generate_funnel_chart",
+          "description": "Generate a funnel chart to visualize the progressive reduction of data as it passes through stages, such as, the conversion rates of users from visiting a website to completing a purchase."
+        },
+        {
+          "name": "generate_gauge_chart",
+          "description": "Generate a gauge chart to display single indicator's current status, such as, CPU usage rate, completion progress, or performance scores."
+        },
+        {
+          "name": "generate_treemap_chart",
+          "description": "Generate a treemap chart to display hierarchical data and can intuitively show comparisons between items at the same level, such as, show disk space usage with treemap."
+        },
+        {
+          "name": "generate_sunburst_chart",
+          "description": "Generate a sunburst chart to display multi-level hierarchical data, such as, organizational structure, file system hierarchy, or category breakdown."
+        },
+        {
+          "name": "generate_heatmap_chart",
+          "description": "Generate a heatmap chart to display data density or intensity distribution, such as, user activity patterns by time and day, or correlation matrix."
+        },
+        {
+          "name": "generate_candlestick_chart",
+          "description": "Generate a candlestick chart for financial data visualization, such as, stock prices, cryptocurrency prices, or other OHLC (Open-High-Low-Close) data."
+        },
+        {
+          "name": "generate_boxplot_chart",
+          "description": "Generate a boxplot chart to show data for statistical summaries among different categories, such as, comparing the distribution of data points across categories."
+        },
+        {
+          "name": "generate_graph_chart",
+          "description": "Generate a network graph chart to show relationships (edges) between entities (nodes), such as, relationships between people in social networks."
+        },
+        {
+          "name": "generate_parallel_chart",
+          "description": "Generate a parallel coordinates chart to display multi-dimensional data, such as, comparing different products across multiple attributes."
+        },
+        {
+          "name": "generate_tree_chart",
+          "description": "Generate a tree chart to display hierarchical data structure, such as, organizational chart, family tree, or file directory structure."
+        }
+      ]
+    },
+    {
+      "name": "xsal",
+      "tool_count": 1,
+      "tools": [
+        {
+          "name": "neo4j_query_similar_fa_cases",
+          "description": "按症状关键词在 Neo4j 图库中查相似 FA 案例，用于历史案例借鉴/根因参考。Keywords: 失效分析、相似案例、symptom、FA cases、root cause。可按 project / milestone / station 进一步过滤。"
+        }
+      ]
+    },
+    {
+      "name": "insight",
+      "tool_count": 7,
+      "tools": [
+        {
+          "name": "insight_get_test_item_data",
+          "description": "按工站+版本+阶段批量查测试项明细（每 SN × 每项），用于散点图/CPK/规格线分析。Keywords: 散点图、CPK、scatter plot、test items。详情→insight_get_test_item_detail_by_record_id；SN历史→insight_get_sn_history_records；良率→insight_get_test_item_summary。"
+        },
+        {
+          "name": "insight_get_sn_history_records",
+          "description": "按 SN + Milestone 查单台设备在指定阶段的全部测试记录（按时间倒序），用于追测试履历/FAIL 工站。Keywords: SN历史、trajectory、FAIL追查、test history。返回的 id（rcrdKey=endTime+sn）可直接传给 insight_get_test_item_detail_by_record_id。"
+        },
+        {
+          "name": "insight_get_test_item_detail_by_record_id",
+          "description": "按 record_id（一条测试记录的主键）查该条记录下所有测试项的实测值与规格限，用于单条 FAIL 根因分析。Keywords: 记录详情、root cause、test item details。record_id 可直接取自 insight_get_sn_history_records 返回的 id 字段。"
+        },
+        {
+          "name": "insight_get_test_item_summary",
+          "description": "按工站+版本+阶段统计每个测试项的通过率/良率，用于良率看板/不良 TOP N/告警。Keywords: 良率、yield、pass rate、TOP N。明细值→insight_get_test_item_data；单条详情→insight_get_test_item_detail_by_record_id。"
+        },
+        {
+          "name": "insight_collect_real_data",
+          "description": "[INTERNAL/测试] 采集生产真实数据并落盘为 mock JSON。⚠️ 仅开发测试用，会请求生产 HBase+Oracle 并写盘；普通业务查询请用 insight_get_* 系列。"
+        },
+        {
+          "name": "insight_list_mock_data",
+          "description": "[INTERNAL/测试] 列出当前可用的 mock 数据文件。⚠️ 仅开发测试用，普通业务查询请用 insight_get_* 系列。"
+        },
+        {
+          "name": "insight_clear_mock_data",
+          "description": "[INTERNAL/测试] 清除 mock 数据文件。⚠️ 仅开发测试用，会真实删除 mock_data 下 JSON 文件；普通业务查询请用 insight_get_* 系列。"
+        }
+      ]
+    },
+    {
+      "name": "cofa",
+      "tool_count": 28,
+      "tools": [
+        {
+          "name": "cofa_get_build_config",
+          "description": "按 config + 阶段 ID 查 Build Config 详情（不存在返回 None）。Keywords: Build Config、配置详情、by config milestone。"
+        },
+        {
+          "name": "cofa_get_product_material_structure",
+          "description": "按 config + 阶段 ID 查产品物料结构（Config → Sub/Component → Materials）。Keywords: 物料结构、material structure、BOM tree。"
+        },
+        {
+          "name": "cofa_list_department_users",
+          "description": "按专案/部门/姓名/工号 查部门用户列表（含职责/订阅位解析为字典值）。Keywords: 部门用户、department user、responsibility、subscribe。"
+        },
+        {
+          "name": "cofa_list_pending_remote_confirmation",
+          "description": "按 project + milestone 查待远程确认 Top 10 耗时机台。Keywords: 待远程确认、pending remote、top 10。"
+        },
+        {
+          "name": "cofa_list_pending_checkin",
+          "description": "按 project + milestone 查待签入 Top 10 耗时机台。Keywords: 待签入、pending check-in、top 10。"
+        },
+        {
+          "name": "cofa_list_pending_2nd_pre_checkin",
+          "description": "按 project + milestone 查待二次预签入 Top 10 耗时机台。Keywords: 二次预签入、2nd pre check-in、top 10。"
+        },
+        {
+          "name": "cofa_list_pending_unit_borrow",
+          "description": "按 project + milestone 查待借机 Top 10 耗时机台。Keywords: 待借机、pending borrow、top 10。"
+        },
+        {
+          "name": "cofa_get_milestone_configuration",
+          "description": "按阶段 ID 查阶段配置（基本信息/自定义日历/子阶段计划/公共字典）。Keywords: 阶段配置、milestone configuration、build plan。"
+        },
+        {
+          "name": "cofa_get_sub_milestone_date_range",
+          "description": "按阶段 ID 查主阶段 + 各子阶段的有效起止时间（key=Default / submilestone）。Keywords: 子阶段时间、date range、build schedule。"
+        },
+        {
+          "name": "cofa_get_track_by_id",
+          "description": "按 track_id 查签入档详情（不存在返回 None）。Keywords: 签入档、track detail、by id。"
+        },
+        {
+          "name": "cofa_get_track_by_dept",
+          "description": "按 FA 部门 ID（+ 可选 fa_status）查签入档列表。Keywords: 部门签入档、dept tracks、by department。"
+        },
+        {
+          "name": "cofa_get_track_symptoms",
+          "description": "按 track_id 查 XTRACK 症状列表。Keywords: XTRACK 症状、track symptom。"
+        },
+        {
+          "name": "cofa_get_bobcat_symptoms",
+          "description": "按 track_id 查 BOBCAT 症状列表。Keywords: Bobcat 症状、bobcat symptom。"
+        },
+        {
+          "name": "cofa_get_borrow_return",
+          "description": "按 track_id 查借还记录列表（保护设备/工具借出归还）。Keywords: 借还记录、borrow return。"
+        },
+        {
+          "name": "cofa_get_fa_details_for_ai",
+          "description": "按 milestone + 症状模糊词查 FA 分析详情（仅 latest='Y'），用于 AI 案例借鉴。Keywords: FA 详情、fa detail、AI 分析、symptom fuzzy。"
+        },
+        {
+          "name": "cofa_get_fa_elapsed_summary",
+          "description": "按阶段 + 用户 + fa_status 统计 FA 耗时分布（待分析/在分/已解决）。Keywords: FA 耗时、elapsed range、status count。"
+        },
+        {
+          "name": "cofa_list_under_fa",
+          "description": "按 milestone + 当前用户权限查正在分析中的机台（Under FA）列表。Keywords: 在分机台、under FA、待分析列表。"
+        },
+        {
+          "name": "cofa_save_fa_draft",
+          "description": "保存 FA 分析草稿（暂存分析步骤/原因/维修动作/改善计划/备注）。Keywords: FA 草稿、save draft、分析暂存。"
+        },
+        {
+          "name": "cofa_get_unit_fa_detail",
+          "description": "按 track_id 查单个机台 FA 详情（状态/工站/部门/症状/根因）。Keywords: FA 详情、fa detail、unit detail。"
+        },
+        {
+          "name": "cofa_checkin_board_chart",
+          "description": "按 project + milestone 统计机台签入看板（各状态计数）。Keywords: 签入看板、check-in board、statistics。"
+        },
+        {
+          "name": "cofa_unit_tracking_board_chart",
+          "description": "按 project + milestone 统计机台追踪看板（各状态计数）。Keywords: 追踪看板、tracking board、statistics。"
+        },
+        {
+          "name": "cofa_get_unit_detail",
+          "description": "按 track_id + 借还明细 ID 查机台明细（借还 ID=-1 取最新）。Keywords: 机台明细、unit detail、by track。"
+        },
+        {
+          "name": "cofa_list_track_operate_history",
+          "description": "按 track_id 查机台流转历史（操作记录/责任人/时间）。Keywords: 流转历史、track operate history、audit log。"
+        },
+        {
+          "name": "cofa_list_checkin_records_by_sn",
+          "description": "按 milestone + SN 查该机台的签入记录（最多 5 条）。Keywords: 签入记录、checkin records、by sn。"
+        },
+        {
+          "name": "cofa_get_unit_checkin_details",
+          "description": "按 track_id 列表批量查机台签入详情（SN/Config/工站/班别/症状 等）。Keywords: 机台签入、check in detail、track id。"
+        },
+        {
+          "name": "cofa_list_users",
+          "description": "分页查用户列表，支持用户名/中文名/状态/组ID 过滤。Keywords: 用户列表、user list、paging。"
+        },
+        {
+          "name": "cofa_get_user",
+          "description": "按用户 ID 查单个用户信息（不存在返回 None）。Keywords: 用户详情、user detail、by id。"
+        },
+        {
+          "name": "cofa_search_users",
+          "description": "按关键词模糊搜索用户（用户名/中文名/邮箱）。Keywords: 搜索用户、search user、fuzzy match。"
+        }
+      ]
+    }
+  ]
+}
