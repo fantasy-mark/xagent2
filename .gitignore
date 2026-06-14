@@ -1,0 +1,25 @@
+# ===== Rust build artifacts =====
+target/
+**/target/
+**/*.rs.bk
+Cargo.lock.bak
+
+# ===== Local model cache (fastembed-rs downloads here) =====
+models/
+**/models/
+**/*.onnx
+**/*.onnx.data
+.cache/
+**/.cache/
+
+# ===== OS / IDE =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===== Local secrets / config =====
+.env
+.env.local
